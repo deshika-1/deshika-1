@@ -1,202 +1,148 @@
-<!-- ===================================================== -->
-<!-- DESHIKA SHARMA | DEVELOPER PORTFOLIO                   -->
-<!-- ===================================================== -->
+
+<!-- DESHIKA SHARMA | GITHUB PROFILE -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0A192F,45:112240,100:233554&text=DESHIKA%20SHARMA&fontSize=42&fontColor=CCD6F6&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%2FML%20%7C%20PROBLEM%20SOLVING&descSize=13&descAlignY=59&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:101827,100:243B55&text=DESHIKA%20SHARMA&fontSize=42&fontColor=FFFFFF&fontAlignY=43&desc=SOFTWARE%20DEVELOPMENT%20%7C%20PYTHON%20%7C%20AI%2FML&descSize=14&descAlignY=68&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=64FFDA&center=true&vCenter=true&width=650&lines=Software+Development+%7C+AI%2FML+%7C+Automation;First-Year+B.Tech+Student+at+VGU+Jaipur;Building+Practical+Solutions+with+Python;Exploring+AI%2FML+and+Emerging+Technologies;Focused+on+Clean%2C+Reliable+Code." />
+<br/>
 
-<br/><br/>
+### Software Development Student | Python | Exploring AI & Open Source
+
+Building technical foundations, developing practical projects, and exploring emerging technologies.
+
+<br/>
 
 <a href="https://www.linkedin.com/in/deshika-sharma-93a860442/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:deshikash01@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/deshika-1">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=deshika-1&style=flat-square&color=233554&label=PROFILE+VISITORS"/>
-
 </div>
 
 ---
 
-## ✦ About Me
+## About Me
 
-I'm **Deshika Sharma**, a first-year B.Tech student at **VGU Jaipur, India**, with a strong interest in software development and applied AI/ML.
+I'm **Deshika Sharma**, a first-year B.Tech student at **VGU Jaipur, India**, interested in software development, problem-solving, and emerging technologies.
 
-I enjoy building practical, well-structured projects and am actively developing my skills through coursework, hackathons, and independent projects.
+I enjoy learning by building, experimenting with new tools, and understanding how technology can solve practical problems.
 
-- 🎓 First-Year B.Tech Student, VGU Jaipur
-- 💻 Learning Python and Web Development
-- 🤖 Exploring AI/ML and Generative AI
-- ⚙️ Interested in Automation and emerging technologies
-- 🏆 Runner-up, Code-e-Manipal 2026
-- 🌱 Learning through hands-on project building
-- 🤝 Open to internships, collaborations, and open-source contributions
-
----
-
-## ✦ How I Work
-
-<div align="center">
-
-| 🔍 Learn | 🛠️ Build | 📈 Improve |
-|:---:|:---:|:---:|
-| Stay curious | Turn ideas into working code | Grow with every project |
-
-</div>
+- 🎓 B.Tech Student at VGU Jaipur
+- 💻 Programming with Python and exploring web development
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- ⚙️ Exploring automation and intelligent systems
+- 🌐 Interested in open-source development and collaborative projects
+- 🏆 Code-e-Manipal 2026 — Runner-up (WareMind)
+- 🤝 Open to internships, technical collaborations, and open-source opportunities
 
 ---
 
-## ✦ Tech Stack & Tools
+## Technical Skills
 
-**Programming & Web Development**
+**Programming Languages & Web Technologies**
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark"/>
 </p>
 
-**Tools & Platforms**
+**Developer Tools & Platforms**
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark"/>
 </p>
 
-**Currently Exploring**
+**Areas of Interest**
 
 <p>
-<img src="https://img.shields.io/badge/AI%2FML-Exploring-233554?style=flat-square"/>
-<img src="https://img.shields.io/badge/Generative%20AI-Learning-1B2A4A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Automation-Exploring-0A66C2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Quantum%20Computing-Curious-112240?style=flat-square"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-Exploring-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Automation-Exploring-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Open%20Source-Interested-2563EB?style=flat-square"/>
 </p>
 
 ---
 
-## ✦ Featured Project
-
-<div align="center">
+## Featured Projects
 
 ### WareMind — Smart Warehouse Automation
 
-<img src="https://img.shields.io/badge/Hackathon-Code--e--Manipal%202026-0A66C2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Achievement-Runner--up-233554?style=flat-square"/>
-
-A warehouse robotics management dashboard focused on fleet monitoring, warehouse visibility, and job management.
-
-**My Role:** Frontend Developer
-
 <a href="https://waremind-6000.netlify.app/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-112240?style=for-the-badge&logo=netlify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live%20Project-Visit%20Website-2563EB?style=flat-square&logo=netlify&logoColor=white"/>
 </a>
+<img src="https://img.shields.io/badge/Code--e--Manipal%202026-Runner--up-DAA520?style=flat-square"/>
 
-</div>
+A warehouse robotics management dashboard designed to improve warehouse visibility, fleet monitoring, and job management.
+
+**Role:** Frontend Developer
+
+**Focus Areas:**
+- Warehouse fleet monitoring interface
+- Floor map and dashboard visualization
+- Job management interface
+- User-focused dashboard design
 
 ---
 
-## ✦ GitHub Analytics
+## Currently Learning & Working On
+
+- Strengthening Python and computer science fundamentals
+- Improving problem-solving and programming skills
+- Learning software development through practical projects
+- Exploring AI/ML and automation
+- Understanding open-source contribution workflows
+- Preparing to contribute to collaborative software projects
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deshika-1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deshika-1&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deshika-1&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deshika-1&layout=compact&theme=github_dark&hide_border=true"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/repo-count/deshika-1?style=for-the-badge&label=PUBLIC%20REPOSITORIES&color=0A66C2"/>
-
-<img src="https://img.shields.io/github/stars/deshika-1?style=for-the-badge&label=TOTAL%20STARS&color=233554"/>
-
-<img src="https://img.shields.io/github/followers/deshika-1?style=for-the-badge&label=FOLLOWERS&color=112240"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=deshika-1&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 
 ---
 
-## ✦ Contribution Streak
+## Contribution Activity
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=deshika-1&theme=tokyonight&hide_border=true&background=0A192F&ring=64FFDA&fire=38BDF8&currStreakLabel=64FFDA&sideLabels=8892B0&dates=495670"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deshika-1&bg_color=0D1117&color=58A6FF&line=388BFD&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
 
 </div>
 
 ---
 
-## ✦ Contribution Activity
+## Connect With Me
+
+I'm interested in connecting with developers, open-source contributors, mentors, and engineering teams.
+
+If you're working on interesting software projects or exploring AI and emerging technologies, I'd love to connect.
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deshika-1&bg_color=0A192F&color=64FFDA&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Coding%20Activity"/>
-
-</div>
-
----
-
-## ✦ Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/deshika-1/deshika-1/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
-
-</div>
-
----
-
-## ✦ GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=deshika-1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%"/>
-
-</div>
-
----
-
-## ✦ Currently Working Towards
-
-- [ ] Strengthening core programming fundamentals
-- [ ] Building meaningful, portfolio-worthy software projects
-- [ ] Applying AI/ML concepts through practical projects
-- [ ] Making my first open-source contribution
-- [ ] Participating in more hackathons
-- [ ] Gaining real-world development experience through internships
-
----
-
-## ✦ Let's Connect
-
-<div align="center">
-
-I'm always glad to connect with developers, mentors, and teams working on meaningful software and AI/ML projects.
-
-**Open to discussing Python, AI/ML, Software Development, Automation, and hackathon collaborations.**
-
-<br/>
 
 <a href="https://www.linkedin.com/in/deshika-sharma-93a860442/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:deshikash01@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=64FFDA&center=true&vCenter=true&width=500&lines=Always+Learning.+Always+Building.;Open+to+Opportunities+in+Software+Development." />
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0A192F,50:112240,100:233554&section=footer"/>
+<sub>Always learning. Always building. Focused on meaningful engineering.</sub>
 
 </div>
